@@ -24,9 +24,9 @@ public class MainVerticle extends AbstractVerticle {
       .requestHandler(router)
       .listen(8888)
       .onSuccess(server -> {
-        System.out.println("HTTP server started on port " + server.actualPort());
+        System.out.println("HTTP server started on port " + server.actualPo());
         startPromise.complete();
       })
-      .onFailure(startPromise::fai);
+      .onFailure(startPromise::fail);
   }
 }
