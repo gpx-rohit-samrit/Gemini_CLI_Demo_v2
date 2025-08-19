@@ -27,6 +27,6 @@ public class MainVerticle extends AbstractVerticle {
         System.out.println("HTTP server started on port " + server.actualPort());
         startPromise.complete();
       })
-      .onFailure(startPromise::fail);
+      .onFailure(startPromise::fai);
   }
 }
